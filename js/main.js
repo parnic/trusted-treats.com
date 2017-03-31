@@ -74,7 +74,7 @@ jQuery(document).ready(function(){
 	$('#contact').submit(function() {
 		$.ajax({
 			type: 'POST',
-			url: base_url+"ajaxform.php",
+			url: "ajaxform.php",
 			dataType: 'json',
 			data: {
 				'action':$(this).attr('id'),
@@ -99,7 +99,7 @@ jQuery(document).ready(function(){
 	if($(".widget_twitter").length){
 		$.ajax({
 			type: 'POST',
-			url: base_url+"ajaxform.php",
+			url: "ajaxform.php",
 			dataType: 'html',
 			data: {
 				'action':'get_tweets'
