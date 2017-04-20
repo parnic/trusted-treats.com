@@ -122,13 +122,13 @@ header{
 	padding: 35px 0 20px;
 }
 #logo{
-	background: url(images/logo.png) no-repeat;
+	background: url(images/cakedots-bold-small.png) no-repeat;
 	width: 119px;
 	height: 39px;
 	float: left;
 }
 .home #logo{
-	background: url(images/logo_home.png) no-repeat;
+	background: url(images/cakedots-bold-small.png) no-repeat;
 }
 header .socials{
 	float: right;
@@ -196,6 +196,12 @@ header .socials li a.youtube{
 }
 header .socials li a.youtube:hover{
 	background-position: -352px -34px;
+}
+header .socials li a.instagram{
+	background-position: -390px 0;
+}
+header .socials li a.instagram:hover{
+	background-position: -390px -34px;
 }
 #home_header header .socials li a{
 	background-image: url(images/ico_socials_top_home.png);
@@ -467,7 +473,7 @@ nav li.current-page-item a {
 }
 
 .slider-banner .info {
-	padding: 300px 0 0;
+	padding: 200px 0 0;
 	margin: auto;
 }
 
@@ -1564,7 +1570,7 @@ footer section{
 	overflow: hidden;
 }
 #logo_footer{
-	background: url(images/logo_footer.png) no-repeat;
+	background: url(images/cakedots-bold-small.png) no-repeat;
 	width: 126px;
 	height: 41px;
 	float: left;
