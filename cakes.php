@@ -39,7 +39,7 @@ require_once("header.php");
 							</div><!-- /work -->
 							<div class="work isotope-item cat-home-flavor">
 								<h3>Delivery</h3>
-								<p>Flat delivery fee of $25 within 15 miles.<br/>Quotes are available for further distances.</p>
+								<p>Flat delivery fee of $25 within 10 miles.<br/>Quotes are available for further distances.</p>
 								<h3>Payment</h3>
 								<p>Payment is accepted at pickup via Cash, Check, or Credit Card (3% convenience fee for Credit Card payments).</p>
 							</div><!-- /work -->
