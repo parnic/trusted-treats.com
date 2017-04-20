@@ -1,3 +1,9 @@
+<?
+function endsWith($haystack, $needle) {
+    // search forward starting from end minus needle length characters
+    return $needle === "" || (($temp = strlen($haystack) - strlen($needle)) >= 0 && strpos($haystack, $needle, $temp) !== false);
+}
+?>
 <!DOCTYPE html>
 <!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
 <!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
@@ -56,12 +62,12 @@ if ($showBanner)
 						<nav>
 				        		<ul>
 				        			<li><a href="index.php">Home</a></li>
-								<li><a href="cakes.php">Cakes</a></li>
+								<li<? if(endsWith($_SERVER["PHP_SELF"],"/cakes.php")) echo " class='active'"?>><a href="cakes.php">Cakes</a></li>
 <!--								<li><a href="pricing.html">Pricing</a></li>
 -->
-								<li><a href="about.php">About Us</a></li>
-								<li><a href="contact.php">Contact Us</a></li>
-								<li><a href="disclaimer.php">Allergy Disclaimer</a></li>
+								<li<? if(endsWith($_SERVER["PHP_SELF"],"/about.php")) echo " class='active'"?>><a href="about.php">About Us</a></li>
+								<li<? if(endsWith($_SERVER["PHP_SELF"],"/contact.php")) echo " class='active'"?>><a href="contact.php">Contact Us</a></li>
+								<li<? if(endsWith($_SERVER["PHP_SELF"],"/disclaimer.php")) echo " class='active'"?>><a href="disclaimer.php">Allergy Disclaimer</a></li>
 <!--
 								<li>
 									<a href="shortcodes-with-sidebar.html">Other Pages <span class="drops"></span></a>
