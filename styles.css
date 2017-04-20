@@ -1415,7 +1415,7 @@ img.wp-smiley{ padding: 0; border: none; }
 #works #portfolio .work p{
 	height: 50px;
 	line-height: 25px;
-	overflow: hidden;
+/*	overflow: hidden;*/
 }
 #works .work.last{
 	margin: 0;
