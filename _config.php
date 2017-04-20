@@ -1,6 +1,6 @@
 <?php
 	$settings = array(
-		'email_contact' => array('email'=>'info@yastech.ca'),		
+		'email_contact' => array('email'=>'loyce@trusted-treats.com', 'title'=>'Web contact form'),
 		'twitter' => array(
 			'screenname' => 'bestpsdfreebies',
 			'key'=>'BOmazbuKUiXqpvcdBtuXbw', 

@@ -60,7 +60,8 @@
 				require_once('lib/mailer/class.phpmailer.php');
 				$mail = new PHPMailer();
 
-				$mail->SetFrom($settings['email_contact']['email']);
+				$mail->AddReplyTo($_POST['f_email']);
+				$mail->SetFrom($settings['email_contact']['email'], $settings['email_contact']['title']);
 				$mail->AddAddress($addr);
 				$mail->Subject = $subj;
 				$mail->isHtml = false;
