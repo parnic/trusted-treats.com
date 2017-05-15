@@ -123,7 +123,7 @@ header{
 }
 #logo{
 	background: url(images/cakedots-bold-small.png) no-repeat;
-	width: 119px;
+	width: 96px;
 	height: 39px;
 	float: left;
 }
@@ -1571,8 +1571,8 @@ footer section{
 }
 #logo_footer{
 	background: url(images/cakedots-bold-small.png) no-repeat;
-	width: 126px;
-	height: 41px;
+	width: 96px;
+	height: 39px;
 	float: left;
 	margin: 5px 0 0 0;
 }
