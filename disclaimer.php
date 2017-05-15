@@ -9,7 +9,7 @@ require_once("header.php");
 		<div class="wrapper">
 			<section class="call_action">
 				<div>
-					<h3>Cleaning/Sanitizing/Anti-Cross-Contamination Procedures:</h3>
+					<h3>Cleaning, Sanitizing, Anti-Cross-Contamination Procedures:</h3>
 					<p>Consistently washing hands before, during and after producing or touching different products and drying with a fresh paper towel.</p>
 					<p>Use a paper towel to turn the water on and off to prevent cross-contamination from occurring at the sink.</p>
 					<p>Thoroughly clean and sanitize ALL areas and equipment between ALL products.</p>
