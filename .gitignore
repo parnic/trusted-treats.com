@@ -1,1 +1,3 @@
 lib/twitter/.tweetcache
+.well-known/
+old/
