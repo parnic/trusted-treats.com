@@ -1,3 +1,7 @@
-lib/twitter/.tweetcache
-.well-known/
-old/
+# Original high-resolution source photo: keep locally, but publish the optimized derivative.
+images/pic_home_tt_01_full.jpg
+images/cake-full.jpg
+
+# Local/system files
+.DS_Store
+Thumbs.db

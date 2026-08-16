@@ -1,0 +1,20 @@
+# Legacy PHP URLs retain their destination after the move to static hosting.
+/index.php                  /index.html       301
+/cakes.php                  /cakes.html       301
+/about.php                  /about.html       301
+/contact.php                /contact.html     301
+/disclaimer.php             /disclaimer.html  301
+/ajaxform.php               /contact.html     301
+/*.php                      /index.html       301
+
+# Retired template pages now point visitors to the relevant bakery content.
+/portfolio.html             /cakes.html       301
+/portfolio_item.html        /cakes.html       301
+/packages.html              /cakes.html       301
+/services.html              /cakes.html       301
+/process.html               /about.html       301
+/archive.html               /index.html       301
+/blog.html                  /index.html       301
+/blog_item.html             /index.html       301
+/shortcodes-full-width.html /index.html       301
+/shortcodes-with-sidebar.html /index.html     301
